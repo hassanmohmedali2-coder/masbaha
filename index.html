@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مسبحتي">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0iIzBFNkI1QSIvPjxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNGNEZCRjgiIHN0cm9rZS1vcGFjaXR5PSIuMjUiIHN0cm9rZS13aWR0aD0iMjgiLz48Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjE1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTNCMzQxIiBzdHJva2Utd2lkdGg9IjI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9IjcwNyA5NDMiIHRyYW5zZm9ybT0icm90YXRlKC05MCAyNTYgMjU2KSIvPjxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMTA0IiBmaWxsPSIjRjRGQkY4Ii8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyNiIgZmlsbD0iIzBFNkI1QSIvPjwvc3ZnPg==">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0iIzBFNkI1QSIvPjxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNGNEZCRjgiIHN0cm9rZS1vcGFjaXR5PSIuMjUiIHN0cm9rZS13aWR0aD0iMjgiLz48Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjE1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTNCMzQxIiBzdHJva2Utd2lkdGg9IjI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9IjcwNyA5NDMiIHRyYW5zZm9ybT0icm90YXRlKC05MCAyNTYgMjU2KSIvPjxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMTA0IiBmaWxsPSIjRjRGQkY4Ii8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyNiIgZmlsbD0iIzBFNkI1QSIvPjwvc3ZnPg==">
+<style>
+:root { color-scheme: light; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+[hidden] { display: none !important; }
+</style>
+<title>مسبحتي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+<style>
+:root {
+--bg: #EDF1EF;
+--surface: #F8FAF9;
+--fg: #13211D;
+--muted: #566660;
+--line: #D3DCD8;
+--track: #D6E0DC;
+--accent: #0E6B5A;
+--accent-fg: #F4FBF8;
+--gold: #B7791F;
+--f-body: "Tajawal", system-ui, "Segoe UI", Tahoma, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) {
+--bg: #0C1513;
+--surface: #132220;
+--fg: #E6F0EC;
+--muted: #93A8A1;
+--line: #233630;
+--track: #223833;
+--accent: #37BFA3;
+--accent-fg: #06211B;
+--gold: #E3B341;
+color-scheme: dark;
+}
+}
+:root[data-theme="dark"] {
+--bg: #0C1513;
+--surface: #132220;
+--fg: #E6F0EC;
+--muted: #93A8A1;
+--line: #233630;
+--track: #223833;
+--accent: #37BFA3;
+--accent-fg: #06211B;
+--gold: #E3B341;
+color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+background: var(--bg);
+color: var(--fg);
+font-family: var(--f-body);
+font-size: 16px;
+line-height: 1.5;
+padding-block: 16px 48px;
+padding-left: max(16px, env(safe-area-inset-left, 0px));
+padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+#app { max-width: 30rem; margin-inline: auto; display: flex; flex-direction: column; gap: 28px; }
+h1 { font-size: 1.6rem; font-weight: 800; margin: 0; line-height: 1.2; }
+h2 { font-size: 0.9rem; font-weight: 700; color: var(--muted); margin: 0 0 10px; }
+.muted { color: var(--muted); margin: 2px 0 0; font-size: 0.95rem; }
+
+.dial { position: relative; width: min(76vw, 19rem); aspect-ratio: 1; margin-inline: auto; max-width: 100%; }
+.dial svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.track { fill: none; stroke: var(--track); stroke-width: 7; }
+.arc { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; transition: stroke-dashoffset 0.25s ease, stroke 0.25s; }
+.arc.done { stroke: var(--gold); }
+#tap {
+position: absolute; inset: 13%;
+border-radius: 50%; border: 0;
+background: var(--accent); color: var(--accent-fg);
+display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+padding: 0 10px;
+touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none;
+transition: transform 0.08s;
+}
+#tap:active { transform: scale(0.97); }
+#tap:focus-visible { outline-offset: 6px; }
+.cur { font-size: 0.95rem; font-weight: 500; opacity: 0.92; }
+.count { font-size: clamp(3rem, 17vw, 4.6rem); font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.hint { font-size: 0.8rem; opacity: 0.8; }
+.msg { text-align: center; margin: 16px 0 0; min-height: 1.5em; font-weight: 500; }
+.tools { display: flex; justify-content: center; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+.ghost { background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 7px 18px; }
+.ghost:disabled { opacity: 0.4; cursor: default; }
+
+.chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.chip {
+display: flex; justify-content: space-between; align-items: center; gap: 8px;
+min-width: 0; padding: 10px 12px; text-align: start;
+background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+}
+.chip[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.chip .n { color: var(--muted); font-weight: 700; font-variant-numeric: tabular-nums; }
+.goals { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.pill[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
+.stats dt { font-size: 0.82rem; color: var(--muted); }
+.stats dd { margin: 0; font-size: 1.7rem; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.hist { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.hist li { display: grid; grid-template-columns: 4.4rem minmax(0, 1fr) 3.6rem; align-items: center; gap: 10px; }
+.hist .day { font-size: 0.92rem; }
+.bar { height: 8px; border-radius: 4px; background: var(--track); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
+.bar i.hit { background: var(--gold); }
+.hist .num { text-align: end; font-weight: 700; font-variant-numeric: tabular-nums; }
+.sync { text-align: center; font-size: 0.82rem; color: var(--muted); margin: 0; }
+
+.mnav { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.mnav b { font-size: 1.1rem; }
+.mnav .ghost { min-width: 44px; font-size: 1.2rem; line-height: 1; padding: 8px 14px; }
+.chip.all { grid-column: 1 / -1; }
+.mhead { margin: 16px 0 12px; font-weight: 700; font-size: 1.05rem; }
+.stats.m4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.chart { display: flex; align-items: flex-end; gap: 2px; height: 130px; border-bottom: 1px solid var(--line); }
+.col { flex: 1; min-width: 0; height: 100%; display: flex; align-items: flex-end; padding: 0; border: 0; background: transparent; border-radius: 3px 3px 0 0; }
+.col i { display: block; width: 100%; height: 3px; background: var(--track); border-radius: 2px 2px 0 0; }
+.col i.on { background: var(--accent); }
+.col i.on.hit { background: var(--gold); }
+.col[aria-pressed="true"] { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.axis { display: flex; gap: 2px; margin-top: 4px; }
+.axis span { flex: 1; min-width: 0; display: flex; justify-content: center; }
+.axis b { flex: none; white-space: nowrap; font-size: 0.68rem; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.axis .t b { font-weight: 800; color: var(--fg); }
+.mread { margin: 10px 0 0; min-height: 3em; color: var(--muted); }
+
+.mile { margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; text-align: center; font-weight: 700; line-height: 1.5;
+background: color-mix(in srgb, var(--gold) 16%, var(--surface)); border: 1px solid var(--gold); }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 10%, 50%, 90% { transform: translateX(-8px); } 30%, 70% { transform: translateX(8px); } }
+.dial.shake { animation: shake 0.7s ease-in-out; }
+
+.wdays { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin-bottom: 12px; }
+.wd { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0; min-width: 0;
+background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.wd .l { font-size: 1.2rem; font-weight: 800; line-height: 1.2; }
+.wd .n { font-size: 0.72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.wd .c { font-size: 0.7rem; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.wd.today { border-color: var(--gold); }
+.wd[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+.wd[aria-pressed="true"] .n, .wd[aria-pressed="true"] .c { color: var(--accent-fg); }
+.wd:disabled { opacity: 0.4; cursor: default; }
+.wcard { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.wcard h3 { margin: 0 0 10px; font-size: 1.05rem; }
+.wlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.wlist li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+.wlist .nm { overflow-wrap: anywhere; }
+.wlist .num { font-weight: 800; font-variant-numeric: tabular-nums; }
+.wtotal { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+.arc, #tap { transition: none; }
+.dial.shake { animation: none; }
+}
+</style>
+</head>
+<body>
+
+
+<div id="app" dir="rtl" lang="ar">
+<header>
+<h1>مسبحتي</h1>
+<p id="date" class="muted"></p>
+</header>
+
+<section aria-label="العدّاد">
+<div class="dial">
+<svg viewBox="0 0 120 120" aria-hidden="true">
+<circle class="track" cx="60" cy="60" r="54"></circle>
+<circle id="arc" class="arc" cx="60" cy="60" r="54" transform="rotate(-90 60 60)"></circle>
+</svg>
+<button id="tap" type="button" aria-label="سبّح">
+<span id="curName" class="cur"></span>
+<span id="count" class="count">0</span>
+<span class="hint">اضغط عشان تسبّح</span>
+</button>
+</div>
+<p id="msg" class="msg" aria-live="polite"></p>
+<p id="mile" class="mile" role="status" hidden></p>
+<div class="tools">
+<button id="undo" type="button" class="ghost">تراجع</button>
+<button id="reset" type="button" class="ghost">صفّر اليوم</button>
+</div>
+</section>
+
+<section>
+<h2>اختار الذكر</h2>
+<div id="dhikr" class="chips"></div>
+</section>
+
+<section>
+<h2>الهدف اليومي لكل ذكر</h2>
+<div id="goals" class="goals"></div>
+</section>
+
+<section>
+<h2>تقدّمك</h2>
+<dl class="stats">
+<div><dt>أيام متتالية وصلت فيها الهدف</dt><dd id="stStreak">0</dd></div>
+<div><dt>مجموع آخر ٧ أيام</dt><dd id="stWeek">0</dd></div>
+<div><dt>أعلى يوم</dt><dd id="stBest">0</dd></div>
+</dl>
+<ul id="hist" class="hist"></ul>
+</section>
+
+<section aria-label="إحصائيات الشهر">
+<h2>إحصائيات الشهر</h2>
+<div class="mnav">
+<button id="mPrev" type="button" class="ghost" aria-label="الشهر اللي قبل">›</button>
+<b id="mName"></b>
+<button id="mNext" type="button" class="ghost" aria-label="الشهر اللي بعد">‹</button>
+</div>
+<div id="mChips" class="chips"></div>
+<p id="mHead" class="mhead" aria-live="polite"></p>
+<dl class="stats m4">
+<div><dt>المجموع</dt><dd id="mTotal">0</dd></div>
+<div><dt>أيام فيها تسبيح</dt><dd id="mDays">0</dd></div>
+<div><dt>أعلى يوم</dt><dd id="mBest">0</dd></div>
+<div><dt>المتوسط في اليوم</dt><dd id="mAvg">0</dd></div>
+</dl>
+<div id="mChart" class="chart" role="group" aria-label="عدّ كل يوم في الشهر"></div>
+<div id="mAxis" class="axis" aria-hidden="true"></div>
+<p id="mRead" class="mread" aria-live="polite"></p>
+</section>
+
+<section aria-label="أذكار الأسبوع">
+<h2>أذكار الأسبوع</h2>
+<div class="mnav">
+<button id="wPrev" type="button" class="ghost" aria-label="الأسبوع اللي قبل">›</button>
+<b id="wRange"></b>
+<button id="wNext" type="button" class="ghost" aria-label="الأسبوع اللي بعد">‹</button>
+</div>
+<div id="wDays" class="wdays" role="group" aria-label="أيام الأسبوع"></div>
+<div class="wcard">
+<h3 id="wTitle"></h3>
+<ul id="wList" class="wlist"></ul>
+<p id="wTotal" class="wtotal" hidden></p>
+</div>
+</section>
+
+<p id="sync" class="sync"></p>
+
+<script>
+(function () {
+var DHIKR = [
+{ id: "subhan", t: "سبحان الله" },
+{ id: "hamd", t: "الحمد لله" },
+{ id: "akbar", t: "الله أكبر" },
+{ id: "tahlil", t: "لا إله إلا الله" },
+{ id: "istighfar", t: "أستغفر الله" },
+{ id: "salawat", t: "اللهم صلّ على محمد" },
+{ id: "hawqala", t: "لا حول ولا قوة إلا بالله" }
+];
+var GOALS = [33, 100, 300, 500, 1000];
+var LS = "masbaha:v1";
+var DATE = /^\d{4}-\d\d-\d\d$/;
+var SYNC_TEXT = {
+local: "محفوظ في هذا الجهاز فقط",
+connecting: "بنوصّل بحسابك…",
+saving: "بيتحفظ…",
+synced: "محفوظ في حسابك وبتلقاه في أي جهاز",
+slow: "الاتصال بطيء، تسبيحك محفوظ في الجهاز",
+error: "ما قدرنا نحفظ في حسابك، بنعيد المحاولة",
+ro: "الحفظ في حسابك ما متاح هنا، تسبيحك محفوظ في الجهاز"
+};
+
+var state = { days: {}, settings: { goal: 100, dhikr: "subhan" }, col: null, ready: false, ver: {} };
+var pending = new Set();
+var saving = false, timer = null, lastKey = "";
+
+function el(id) { return document.getElementById(id); }
+function pad(n) { return String(n).padStart(2, "0"); }
+function keyOf(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+function daysAgo(n) { var t = new Date(); return new Date(t.getFullYear(), t.getMonth(), t.getDate() - n); }
+function todayKey() { return keyOf(daysAgo(0)); }
+
+var wf = null, df = null;
+try { wf = new Intl.DateTimeFormat("ar-EG-u-ca-gregory-nu-latn", { weekday: "long" }); } catch (e) {}
+try { df = new Intl.DateTimeFormat("ar-EG-u-ca-gregory-nu-latn", { weekday: "long", day: "numeric", month: "long" }); } catch (e) {}
+function weekday(d) { try { return wf ? wf.format(d) : keyOf(d); } catch (e) { return keyOf(d); } }
+
+function clean(raw) {
+if (!raw || typeof raw !== "object") return null;
+var by = {}, total = 0;
+var src = raw.by && typeof raw.by === "object" ? raw.by : {};
+for (var i = 0; i < DHIKR.length; i++) {
+var v = Math.floor(Number(src[DHIKR[i].id]));
+if (isFinite(v) && v > 0) { by[DHIKR[i].id] = v; total += v; }
+}
+var g = Math.floor(Number(raw.goal));
+return { total: total, by: by, goal: g > 0 && g <= 100000 ? g : 100 };
+}
+function applySettings(s) {
+if (!s || typeof s !== "object") return;
+var g = Math.floor(Number(s.goal));
+if (g > 0 && g <= 100000) state.settings.goal = g;
+for (var i = 0; i < DHIKR.length; i++) if (DHIKR[i].id === s.dhikr) state.settings.dhikr = s.dhikr;
+}
+function loadLocal() {
+try {
+var raw = localStorage.getItem(LS);
+if (!raw) return;
+var o = JSON.parse(raw);
+if (o && o.days) for (var k in o.days) {
+if (!DATE.test(k)) continue;
+var d = clean(o.days[k]);
+if (d) state.days[k] = d;
+}
+if (o && o.settings) applySettings(o.settings);
+} catch (e) {}
+}
+function persistLocal() {
+try { localStorage.setItem(LS, JSON.stringify({ days: state.days, settings: state.settings })); } catch (e) {}
+}
+
+function setSync(s) { el("sync").textContent = SYNC_TEXT[s] || ""; }
+
+function markDirty(key) {
+state.ver[key] = (state.ver[key] || 0) + 1;
+persistLocal();
+if (!state.col || !state.ready) return;
+pending.add(key);
+schedule();
+}
+function schedule() { clearTimeout(timer); timer = setTimeout(flush, 700); }
+
+async function flush() {
+if (!state.col || !state.ready || saving) return;
+saving = true;
+var failed = false, fatal = false;
+setSync("saving");
+try {
+while (pending.size) {
+var key = pending.values().next().value;
+var v = state.ver[key] || 0;
+if (key !== "settings" && !state.days[key]) { pending.delete(key); continue; }
+try {
+if (key === "settings") {
+await state.col.doc("settings").set({ goal: state.settings.goal, dhikr: state.settings.dhikr });
+} else {
+var d = state.days[key];
+await state.col.doc(key).set({ total: d.total, by: d.by, goal: d.goal });
+}
+if ((state.ver[key] || 0) === v) pending.delete(key);
+} catch (e) {
+failed = true;
+if (e && (e.code === "invalid_argument" || e.code === "not_granted" || e.code === "revoked")) fatal = true;
+break;
+}
+}
+} finally { saving = false; }
+if (fatal) { setSync("ro"); return; }
+if (failed) { setSync("error"); clearTimeout(timer); timer = setTimeout(flush, 15000); return; }
+setSync("synced");
+}
+
+function applyFirst(snap) {
+var remote = {}, remoteSettings = null;
+snap.docs.forEach(function (ds) {
+var data = ds.data();
+if (!data) return;
+if (ds.id === "settings") remoteSettings = data;
+else if (DATE.test(ds.id)) { var c = clean(data); if (c) remote[ds.id] = c; }
+});
+for (var k in remote) {
+var l = state.days[k];
+if (l && l.total > remote[k].total) pending.add(k);
+else { state.days[k] = remote[k]; pending.delete(k); }
+}
+for (var j in state.days) if (!remote[j] && state.days[j].total > 0) pending.add(j);
+if (remoteSettings) { applySettings(remoteSettings); pending.delete("settings"); }
+else pending.add("settings");
+state.ready = true;
+}
+function applyLater(snap) {
+snap.docs.forEach(function (ds) {
+var data = ds.data();
+if (!data || pending.has(ds.id)) return;
+if (ds.id === "settings") applySettings(data);
+else if (DATE.test(ds.id)) { var c = clean(data); if (c) state.days[ds.id] = c; }
+});
+}
+
+async function connect() {
+if (!window.claude || typeof window.claude.use !== "function") return;
+try {
+var res = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+var db = res[0], user = res[1];
+var uid = user ? await user.id() : null;
+if (!db || !uid) return;
+state.col = db.collection("data/users/" + uid);
+setSync("connecting");
+var slow = setTimeout(function () { if (!state.ready) setSync("slow"); }, 10000);
+state.col.onSnapshot(function (snap) {
+if (snap.metadata && snap.metadata.fromCache) return;
+clearTimeout(slow);
+if (!state.ready) applyFirst(snap); else applyLater(snap);
+persistLocal();
+render();
+if (pending.size) schedule(); else setSync("synced");
+}, function () { clearTimeout(slow); state.col = null; setSync("slow"); });
+} catch (e) { state.col = null; }
+}
+
+function buzz(strong) {
+try { if (navigator.vibrate) navigator.vibrate(strong ? [30, 40, 30] : 8); } catch (e) {}
+}
+function tap() {
+var key = todayKey();
+var day = state.days[key] || (state.days[key] = { total: 0, by: {}, goal: state.settings.goal });
+var id = state.settings.dhikr;
+day.by[id] = (day.by[id] || 0) + 1;
+day.total += 1;
+day.goal = state.settings.goal;
+markDirty(key);
+var cnt = day.by[id];
+if (cnt % 1000 === 0) milestone(id, cnt); else buzz(cnt === day.goal);
+render();
+}
+function undo() {
+var day = state.days[todayKey()], id = state.settings.dhikr;
+if (!day || !day.by[id]) return;
+day.by[id] -= 1;
+if (day.by[id] <= 0) delete day.by[id];
+day.total = Math.max(0, day.total - 1);
+markDirty(todayKey());
+render();
+}
+function resetToday() {
+var key = todayKey(), day = state.days[key];
+if (!day) return;
+day.by = {}; day.total = 0;
+markDirty(key);
+render();
+}
+
+function streak() {
+function reached(k) { var d = state.days[k]; return !!d && d.total > 0 && d.total >= (d.goal || state.settings.goal); }
+var n = 0, i = reached(keyOf(daysAgo(0))) ? 0 : 1;
+for (; i < 4000; i++) { if (reached(keyOf(daysAgo(i)))) n++; else break; }
+return n;
+}
+
+var C = 2 * Math.PI * 54;
+var arc = el("arc");
+arc.style.strokeDasharray = String(C);
+var chipEls = {}, goalEls = {};
+
+DHIKR.forEach(function (d) {
+var b = document.createElement("button");
+b.type = "button"; b.className = "chip";
+var s = document.createElement("span"); s.textContent = d.t;
+var n = document.createElement("span"); n.className = "n"; n.textContent = "0";
+b.append(s, n);
+b.addEventListener("click", function () { state.settings.dhikr = d.id; markDirty("settings"); render(); });
+el("dhikr").append(b);
+chipEls[d.id] = { b: b, n: n };
+});
+GOALS.forEach(function (g) {
+var b = document.createElement("button");
+b.type = "button"; b.className = "pill"; b.textContent = String(g);
+b.addEventListener("click", function () {
+state.settings.goal = g;
+markDirty("settings");
+var day = state.days[todayKey()];
+if (day) { day.goal = g; markDirty(todayKey()); }
+render();
+});
+el("goals").append(b);
+goalEls[g] = b;
+});
+
+function renderHist() {
+var items = [], max = 1, week = 0, i;
+for (i = 0; i < 7; i++) {
+var d = daysAgo(i), day = state.days[keyOf(d)];
+var total = day ? day.total : 0, goal = (day && day.goal) || state.settings.goal;
+items.push({ d: d, i: i, total: total, hit: total > 0 && total >= goal });
+week += total;
+if (total > max) max = total;
+}
+var lis = items.map(function (it) {
+var li = document.createElement("li");
+var name = document.createElement("span"); name.className = "day";
+name.textContent = it.i === 0 ? "اليوم" : it.i === 1 ? "أمس" : weekday(it.d);
+var bar = document.createElement("span"); bar.className = "bar";
+var fill = document.createElement("i"); if (it.hit) fill.className = "hit";
+fill.style.width = (it.total / max * 100) + "%";
+bar.append(fill);
+var num = document.createElement("span"); num.className = "num";
+num.textContent = String(it.total) + (it.hit ? " ✓" : "");
+li.append(name, bar, num);
+return li;
+});
+el("hist").replaceChildren.apply(el("hist"), lis);
+var best = 0;
+for (var k in state.days) if (state.days[k].total > best) best = state.days[k].total;
+el("stStreak").textContent = String(streak());
+el("stWeek").textContent = String(week);
+el("stBest").textContent = String(best);
+}
+
+function render() {
+var key = todayKey();
+if (key !== lastKey) {
+lastKey = key;
+try { el("date").textContent = df ? df.format(new Date()) : key; } catch (e) { el("date").textContent = key; }
+}
+var day = state.days[key], total = day ? day.total : 0, goal = state.settings.goal;
+var cur = DHIKR.filter(function (d) { return d.id === state.settings.dhikr; })[0] || DHIKR[0];
+el("curName").textContent = cur.t;
+var n = day ? (day.by[cur.id] || 0) : 0;
+el("count").textContent = String(n);
+arc.style.strokeDashoffset = String(C * (1 - Math.min(1, n / goal)));
+arc.classList.toggle("done", n >= goal);
+el("msg").textContent = (n >= goal ? "ما شاء الله، كمّلت هدف " + cur.t : "باقي " + (goal - n) + " للهدف") + (total > n ? " · مجموع اليوم " + total : "");
+DHIKR.forEach(function (d) {
+var c = chipEls[d.id];
+c.n.textContent = String((day && day.by[d.id]) || 0);
+c.b.setAttribute("aria-pressed", d.id === cur.id ? "true" : "false");
+});
+GOALS.forEach(function (g) { goalEls[g].setAttribute("aria-pressed", g === goal ? "true" : "false"); });
+el("undo").disabled = !(day && day.by[cur.id] > 0);
+renderHist();
+renderMonth();
+renderWeek();
+}
+
+/* ---------- إحصائيات الشهر ---------- */
+var now0 = new Date();
+var mv = { y: now0.getFullYear(), m: now0.getMonth(), sel: "all", day: null, follow: true };
+var mf = null;
+try { mf = new Intl.DateTimeFormat("ar-EG-u-ca-gregory-nu-latn", { month: "long", year: "numeric" }); } catch (e) {}
+function monthName(y, m) {
+try { return mf ? mf.format(new Date(y, m, 1)) : y + "-" + pad(m + 1); } catch (e) { return y + "-" + pad(m + 1); }
+}
+function dayLabel(k) {
+var p = k.split("-");
+try { return df ? df.format(new Date(+p[0], +p[1] - 1, +p[2])) : k; } catch (e) { return k; }
+}
+var mChipEls = {};
+[{ id: "all", t: "الكل" }].concat(DHIKR).forEach(function (d) {
+var b = document.createElement("button");
+b.type = "button"; b.className = "chip" + (d.id === "all" ? " all" : "");
+var s = document.createElement("span"); s.textContent = d.t;
+var n = document.createElement("span"); n.className = "n"; n.textContent = "0";
+b.append(s, n);
+b.addEventListener("click", function () { mv.sel = d.id; mv.day = null; render(); });
+el("mChips").append(b);
+mChipEls[d.id] = { b: b, n: n };
+});
+el("mPrev").addEventListener("click", function () {
+mv.follow = false; mv.m--;
+if (mv.m < 0) { mv.m = 11; mv.y--; }
+mv.day = null; render();
+});
+el("mNext").addEventListener("click", function () {
+mv.m++;
+if (mv.m > 11) { mv.m = 0; mv.y++; }
+var n = new Date();
+if (mv.y > n.getFullYear() || (mv.y === n.getFullYear() && mv.m >= n.getMonth())) mv.follow = true;
+mv.day = null; render();
+});
+
+function renderMonth() {
+var now = new Date();
+if (mv.follow) { mv.y = now.getFullYear(); mv.m = now.getMonth(); }
+var y = mv.y, m = mv.m, nDays = new Date(y, m + 1, 0).getDate();
+var isCur = y === now.getFullYear() && m === now.getMonth();
+var todayN = isCur ? now.getDate() : -1;
+var ym = y + "-" + pad(m + 1);
+var sums = { all: 0 };
+DHIKR.forEach(function (x) { sums[x.id] = 0; });
+var vals = [], active = 0, best = 0;
+for (var d = 1; d <= nDays; d++) {
+var k = ym + "-" + pad(d), day = state.days[k];
+if (day) {
+sums.all += day.total;
+DHIKR.forEach(function (x) { sums[x.id] += day.by[x.id] || 0; });
+}
+var v = day ? (mv.sel === "all" ? day.total : (day.by[mv.sel] || 0)) : 0;
+vals.push({ k: k, d: d, v: v, hit: !!day && day.total > 0 && day.total >= (day.goal || state.settings.goal) });
+if (v > 0) active++;
+if (v > best) best = v;
+}
+var total = sums[mv.sel];
+
+var first = null;
+for (var kk in state.days) if (state.days[kk].total > 0 && (first === null || kk < first)) first = kk;
+el("mPrev").disabled = !(first !== null && first.slice(0, 7) < ym);
+el("mNext").disabled = isCur;
+el("mName").textContent = monthName(y, m);
+
+Object.keys(mChipEls).forEach(function (id) {
+mChipEls[id].n.textContent = String(sums[id]);
+mChipEls[id].b.setAttribute("aria-pressed", String(id === mv.sel));
+});
+
+var selDhikr = DHIKR.filter(function (x) { return x.id === mv.sel; })[0];
+var selName = selDhikr ? selDhikr.t : "كل الأذكار";
+el("mHead").textContent = total
+? selName + ": " + total + " مرة في " + monthName(y, m)
+: "ما سجّلت " + (selDhikr ? selDhikr.t : "تسبيح") + " في " + monthName(y, m) + ".";
+
+var elapsed = isCur ? todayN : nDays;
+el("mTotal").textContent = String(total);
+el("mDays").textContent = String(active);
+el("mBest").textContent = String(best);
+el("mAvg").textContent = String(Math.round(total / elapsed * 10) / 10);
+
+var maxV = Math.max(1, best);
+var cols = vals.map(function (o) {
+var b = document.createElement("button");
+b.type = "button";
+b.setAttribute("aria-pressed", String(mv.day === o.k));
+b.setAttribute("aria-label", dayLabel(o.k) + ": " + o.v);
+b.className = "col";
+var i = document.createElement("i");
+if (o.v > 0) {
+i.style.height = Math.max(4, o.v / maxV * 100) + "%";
+i.className = "on" + (mv.sel === "all" && o.hit ? " hit" : "");
+}
+b.append(i);
+b.addEventListener("click", function () { mv.day = mv.day === o.k ? null : o.k; render(); });
+return b;
+});
+el("mChart").replaceChildren.apply(el("mChart"), cols);
+
+var labels = vals.map(function (o) {
+var s = document.createElement("span");
+if (o.d === todayN) s.className = "t";
+if (o.d === 1 || o.d === nDays || (o.d % 5 === 0 && o.d <= 25) || o.d === todayN) {
+var b = document.createElement("b"); b.textContent = String(o.d); s.append(b);
+}
+return s;
+});
+el("mAxis").replaceChildren.apply(el("mAxis"), labels);
+
+if (mv.day && mv.day.slice(0, 7) !== ym) mv.day = null;
+if (mv.day) {
+var dd = state.days[mv.day], parts = [];
+if (dd) DHIKR.forEach(function (x) { if (dd.by[x.id]) parts.push(x.t + " " + dd.by[x.id]); });
+var dv = vals[Number(mv.day.slice(8)) - 1].v;
+el("mRead").textContent = dayLabel(mv.day) + ": " + dv + " مرة" +
+(mv.sel === "all" && parts.length ? " (" + parts.join("، ") + ")" : "");
+} else {
+el("mRead").textContent = "اضغط على أي يوم تشوف تفاصيلو.";
+}
+}
+
+/* ---------- كل ألف ---------- */
+var mileTimer = null;
+function milestone(id, cnt) {
+var d = DHIKR.filter(function (x) { return x.id === id; })[0] || DHIKR[0];
+var k = cnt / 1000, text;
+if (k === 1) text = "مبروك! خلّصت ألف «" + d.t + "». في ميزان حسناتك، بإذن الله.";
+else if (k === 2) text = "ما شاء الله، الألف التاني! الأذكار تكثّر من الرزق، بإذن الله.";
+else text = "ما شاء الله، " + cnt + " مرة من «" + d.t + "» اليوم!";
+var m = el("mile");
+m.textContent = text; m.hidden = false;
+clearTimeout(mileTimer);
+mileTimer = setTimeout(function () { m.hidden = true; }, 12000);
+var dial = document.querySelector(".dial");
+dial.classList.remove("shake"); void dial.offsetWidth; dial.classList.add("shake");
+try { if (navigator.vibrate) navigator.vibrate([200, 100, 200, 100, 400]); } catch (e) {}
+}
+
+/* ---------- أذكار الأسبوع ---------- */
+var LET = ["س", "ا", "ن", "ث", "ر", "خ", "ج"];
+var wv = { off: 0, sel: null };
+var dfy = null, dm = null;
+try { dfy = new Intl.DateTimeFormat("ar-EG-u-ca-gregory-nu-latn", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
+try { dm = new Intl.DateTimeFormat("ar-EG-u-ca-gregory-nu-latn", { day: "numeric", month: "long" }); } catch (e) {}
+function fmtFull(d) { try { return dfy ? dfy.format(d) : keyOf(d); } catch (e) { return keyOf(d); } }
+function fmtShort(d) { try { return dm ? dm.format(d) : keyOf(d); } catch (e) { return keyOf(d); } }
+function mk(tag, cls, text) {
+var e = document.createElement(tag);
+if (cls) e.className = cls;
+if (text != null) e.textContent = text;
+return e;
+}
+el("wPrev").addEventListener("click", function () { wv.off--; wv.sel = null; render(); });
+el("wNext").addEventListener("click", function () { if (wv.off < 0) { wv.off++; wv.sel = null; render(); } });
+
+function renderWeek() {
+var t = new Date(), todayK = todayKey();
+var ws = new Date(t.getFullYear(), t.getMonth(), t.getDate() - ((t.getDay() + 1) % 7) + wv.off * 7);
+var days = [];
+for (var i = 0; i < 7; i++) {
+var dd = new Date(ws.getFullYear(), ws.getMonth(), ws.getDate() + i);
+days.push({ d: dd, k: keyOf(dd) });
+}
+var keys = days.map(function (x) { return x.k; });
+if (!wv.sel || keys.indexOf(wv.sel) < 0) wv.sel = keys.indexOf(todayK) >= 0 ? todayK : keys[0];
+var first = null;
+for (var kk in state.days) if (state.days[kk].total > 0 && (first === null || kk < first)) first = kk;
+el("wPrev").disabled = !(first !== null && first < keys[0]);
+el("wNext").disabled = wv.off >= 0;
+el("wRange").textContent = fmtShort(days[0].d) + " – " + fmtShort(days[6].d);
+
+var btns = days.map(function (x, idx) {
+var day = state.days[x.k], tot = day ? day.total : 0;
+var b = mk("button", "wd" + (x.k === todayK ? " today" : ""));
+b.type = "button";
+b.disabled = x.k > todayK;
+b.setAttribute("aria-pressed", String(x.k === wv.sel));
+b.setAttribute("aria-label", fmtFull(x.d) + ": " + tot);
+b.append(mk("span", "l", LET[idx]), mk("span", "n", String(x.d.getDate())), mk("span", "c", tot ? String(tot) : "–"));
+b.addEventListener("click", function () { wv.sel = x.k; render(); });
+return b;
+});
+el("wDays").replaceChildren.apply(el("wDays"), btns);
+
+var sel = days.filter(function (x) { return x.k === wv.sel; })[0], sd = state.days[wv.sel];
+el("wTitle").textContent = fmtFull(sel.d);
+var rows = [];
+if (sd) DHIKR.forEach(function (x) {
+var c = sd.by[x.id] || 0;
+if (c > 0) { var li = mk("li"); li.append(mk("span", "nm", x.t), mk("span", "num", String(c))); rows.push(li); }
+});
+if (!rows.length) { var empty = mk("li"); empty.append(mk("span", "nm", "ما في تسبيح مسجّل في اليوم ده.")); rows.push(empty); }
+el("wList").replaceChildren.apply(el("wList"), rows);
+var hasTotal = !!(sd && sd.total > 0);
+el("wTotal").hidden = !hasTotal;
+el("wTotal").textContent = hasTotal ? "المجموع: " + sd.total : "";
+}
+
+el("tap").addEventListener("click", tap);
+el("undo").addEventListener("click", undo);
+var rc = null;
+el("reset").addEventListener("click", function () {
+var b = el("reset");
+if (rc) { clearTimeout(rc); rc = null; b.textContent = "صفّر اليوم"; resetToday(); return; }
+b.textContent = "أكيد؟ اضغط تاني";
+rc = setTimeout(function () { rc = null; b.textContent = "صفّر اليوم"; }, 4000);
+});
+document.addEventListener("visibilitychange", function () { if (!document.hidden) render(); });
+setInterval(function () { if (todayKey() !== lastKey) render(); }, 30000);
+
+loadLocal();
+setSync("local");
+render();
+/* standalone: data stays on this device */
+})();
+</script>
+</div>
+
+<script>
+if ("serviceWorker" in navigator) {
+window.addEventListener("load", function () {
+navigator.serviceWorker.register("sw.js").catch(function () {});
+});
+}
+</script>
+</body>
+</html>
